@@ -40,7 +40,7 @@
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top" align="center">
+<td width="50%" valign="top" align="center">
   <a href="https://github.com/RbnApp/desk-remote"><img src="https://raw.githubusercontent.com/RbnApp/desk-remote/main/apps/desk-panel/icons/128x128.png" width="84" alt="Desk-Remote"></a>
   <h3>Desk-Remote</h3>
   <p>Kendi bilgisayarlarınızı kendi özel ağınız üzerinden görün ve yönetin: Windows için uzak masaüstü. Her bilgisayarda Windows ile açılan ajan ve bağlandığınız bilgisayardaki panelle ekran, klavye, fare ve dosya gönderme; UAC ve kilit ekranı dahil. Tailscale ağınızdan geçer, bulut hesabı gerekmez, kendini GitHub sürümlerinden günceller.</p>
@@ -49,6 +49,16 @@
     <img alt="Tauri" src="https://img.shields.io/badge/Tauri-24C8DB?style=flat-square&logo=tauri&logoColor=white">
   </p>
   <p><a href="https://github.com/RbnApp/desk-remote/releases/latest"><b>İndir</b></a> &middot; <a href="https://github.com/RbnApp/desk-remote">Depo</a></p>
+</td>
+<td width="50%" valign="top" align="center">
+  <a href="https://github.com/RbnApp/netto"><img src="https://raw.githubusercontent.com/RbnApp/netto/main/brand/netto-logo-256.png" width="84" alt="Netto"></a>
+  <h3>Netto</h3>
+  <p>3D baskı dükkânları için gelir-gider ve satış defteri: pazaryeri satışları, komisyon ve kargo düşülmüş net kâr, dükkân giderleri, filament alımı ve stoku. Aylık özet, Excel'e aktarma ve yedek. Kayıtlar yalnız kendi bilgisayarınızda durur, hesap gerekmez, kendini GitHub sürümlerinden günceller.</p>
+  <p>
+    <a href="https://github.com/RbnApp/netto/releases/latest"><img alt="Son sürüm" src="https://img.shields.io/github/v/release/RbnApp/netto?label=son%20s%C3%BCr%C3%BCm&style=flat-square"></a>
+    <img alt=".NET WPF" src="https://img.shields.io/badge/.NET-WPF-512BD4?style=flat-square&logo=dotnet&logoColor=white">
+  </p>
+  <p><a href="https://github.com/RbnApp/netto/releases/latest"><b>İndir</b></a> &middot; <a href="https://github.com/RbnApp/netto">Depo</a></p>
 </td>
 </tr>
 </table>
